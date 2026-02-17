@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Detection Result</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+            margin: 50px auto;
+            text-align: center;
+            background-color: #f5f5f5;
+        }
+        .result-box {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        img {
+            max-width: 100%;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        .face-count {
+            font-size: 24px;
+            color: #27ae60;
+            font-weight: bold;
+        }
+        .back-btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 30px;
+            background: #3498db;
+            color: white;
+            border-radius: 5px;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="result-box">
+        <h1>Detection Result</h1>
+        <p class="face-count">Found {{ num_faces }} face(s)!</p>
+        <img src="/image/{{ filename }}" alt="Result">
+        <br>
+        <a href="/" class="back-btn">← Detect Another Image</a>
+    </div>
+</body>
+</html>

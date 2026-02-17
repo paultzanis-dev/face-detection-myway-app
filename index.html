@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Face Detection App</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+            margin: 50px auto;
+            text-align: center;
+            background-color: #f5f5f5;
+        }
+        h1 {
+            color: #2c3e50;
+        }
+        .upload-box {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        input[type="file"] {
+            margin: 20px 0;
+        }
+        input[type="submit"] {
+            background: #3498db;
+            color: white;
+            padding: 10px 30px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="upload-box">
+        <h1>Face Detection App</h1>
+        <p>Upload an image to detect faces</p>
+        
+        <form action="/detect" method="post" enctype="multipart/form-data">
+            <input type="file" name="image" accept="image/jpeg,image/jpg,image/png" required>
+            <br><br>
+            <input type="submit" value="Detect Faces">
+        </form>
+    </div>
+</body>
+</html>
